@@ -1,0 +1,71 @@
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+    text-align: center;
+    background: linear-gradient(to bottom, #001f3f, #003366);
+    color: #fff;
+}
+header {
+    padding: 30px 0;
+    position: relative;
+}
+header img {
+    max-height: 180px; /* تكبير الصورة */
+    border-radius: 50%;
+    border: 3px solid #f0a500;
+    animation: bounce 3s infinite ease-in-out; /* تحريك الصورة */
+}
+h1 {
+    margin: 20px 0 10px;
+    font-size: 2.3rem;
+    animation: slideDown 1s ease-in-out;
+}
+p {
+    font-size: 1.2rem;
+    margin: 15px auto;
+    max-width: 750px;
+    line-height: 1.8;
+    padding: 0 15px;
+    animation: fadeIn 2s ease-in-out;
+}
+.btn {
+    display: inline-block;
+    padding: 15px 30px;
+    margin: 30px 0 50px;
+    background-color: #f0a500;
+    color: black;
+    font-weight: bold;
+    text-decoration: none;
+    border-radius: 30px;
+    font-size: 1.1rem;
+    transition: background-color 0.3s ease, transform 0.2s ease;
+    animation: bounce 3s infinite ease-in-out; /* تحريك الزر */
+}
+.btn:hover {
+    background-color: #ffd369;
+    transform: scale(1.05);
+}
+.icons {
+    margin-top: 30px;
+    font-size: 1.8rem;
+    animation: bounce 2s infinite;
+}
+.bounce-icon {
+    display: inline-block;
+    animation: bounce 2s infinite;
+    margin: 0 6px;
+    cursor: default;
+}
+@keyframes fadeIn {
+    from { opacity: 0; }
+    to { opacity: 1; }
+}
+@keyframes slideDown {
+    from { transform: translateY(-20px); opacity: 0; }
+    to { transform: translateY(0); opacity: 1; }
+}
+@keyframes bounce {
+    0%, 100% { transform: translateY(0); }
+    50% { transform: translateY(-6px); }
+}
